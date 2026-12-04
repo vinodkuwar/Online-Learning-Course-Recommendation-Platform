@@ -1,0 +1,38 @@
+# Environment configuration and local credentials
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# JavaScript dependencies and generated output
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+dist/
+**/dist/
+build/
+**/build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Python virtual environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local logs, editor state, and OS metadata
+*.log
+install-log.txt
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/tasks.json
+
+# Private keys and local certificates
+*.pem
+*.key
+*.p12
+*.pfx
